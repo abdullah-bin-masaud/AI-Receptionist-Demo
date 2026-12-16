@@ -4,7 +4,7 @@ A language model can hold a conversation. A receptionist must also be correct: a
 
 | # | Problem | Solution in one line |
 |---|---|---|
-| 1 | [Invented prices and times](#1-invented-prices-and-times) | Compare every fact with its source before sending |
+| 1 | [Invented prices and times](#1-invented-prices-and-times) | Check prices, dates and times against the business's data before sending |
 | 2 | [Confirmations without a record](#2-confirmations-without-a-record) | A reference must exist in the database |
 | 3 | [Services the AI did not know it had](#3-services-the-ai-did-not-know-it-had) | Give it the full service list on every turn |
 | 4 | [Double and overlapping bookings](#4-double-and-overlapping-bookings) | Let the database reject clashes |

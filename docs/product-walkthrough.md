@@ -6,7 +6,7 @@ The product has three sides: the **customer** chats, the **business** works in i
 
 ### Clinic
 
-The first question is always what the patient needs: a doctor or a blood test. Buttons make common choices quick, and free typing works at every step.
+A greeting opens with the two main choices: a doctor or a blood test. Buttons make common choices quick, and patients can also type their question at any time.
 
 | Doctor consultation | Blood test | Asking for a person |
 |:---:|:---:|:---:|
@@ -68,7 +68,7 @@ Every business has its own dashboard. The pages change with the type of business
 
 ### Restaurant dashboard
 
-**Overview**
+**Overview.** The same summary for a restaurant, with orders in place of bookings.
 
 ![Restaurant overview](../assets/screenshots/restaurant-overview.png)
 
