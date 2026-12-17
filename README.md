@@ -58,7 +58,3 @@ The demo runs on Telegram and website chat. WhatsApp, Instagram and Messenger co
 | Dashboard | Next.js, TypeScript |
 | Automation | n8n |
 | Delivery | Docker Compose, Caddy, GitHub Actions |
-
----
-
-This repository presents the product. The source code is private, and the text, diagrams and screenshots are shared for viewing only.
